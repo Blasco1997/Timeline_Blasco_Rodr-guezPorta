@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi línea del tiempo profesional</title>
+
+    <!-- Link base que será reemplazado -->
+    <link id="cssMain" rel="stylesheet" href="estilostimeline.css">
+
+    <script src="functionsjs.js"></script>
+    <script>
+        window.onload = updateCSS;
+    </script>
+</head>
+<body>
+    <main>
+        <script>
+            const schema = [
+                {
+                    "id": "0",
+                    "date": "12 de septiembre de 2003",
+                    "title": "Inicio de mis estudios de primaria.",
+                    "description": "<p class='paragraph1'>Tras acabar preescolar en el colegio <a href='https://www.edu.xunta.gal/centros/ceiplabartapose/'>CEIP Labarta Pose</a> de mi localidad, Baio, he empezado mis estudios de primaria o EGB en el mismo colegio.</p><img class='image1' src='Imágenes/ColegioDondeEstudie.png' alt='Colegio donde estudié'/>"
+                },
+                {
+                    "id": "1",
+                    "date": "Del 4 al 11 de octubre de 2009",
+                    "title": "Excursión de mi primer encuentro e intercambio de escolares a Madrid.",
+                    "description": "<p class='paragraph1'>Con motivo del proyecto Escuelas Viajeras organizada por la Junta de la Comunidad de Madrid, en una elección al azar de grupos de alumnos de escolares de toda España desde Madrid, a mí y a mis compañeros de clase nos tocó ir una semana de excursión a Madrid.</p><img class='image1' src='Imágenes/EscuelasViajeras1.png' alt='Escuelas Viajeras'/><p class='paragraph2'>Los elegidos de aquella vez fuimos nosotros, un grupo de alumnos de 5º de un colegio de Zaragoza y otro grupo de alumnos de 4º de un colegio de Dos Hermanas, en Sevilla. Nos fuimos conociendo unos a otros y obviamente crear nuevos contactos.</p><img class='image2' src='Imágenes/EscuelasViajeras2.png' alt='Escuelas Viajeras'/><p class='paragraph3'>A lo largo de la semana hicimos un tour por todos los encantos culturales de la ciudad, entre ellos, El museo del Prado, Retiro, etc. hasta visitas al aeropuerto de Barajas y Telemadrid, entre otros.</p><img class='image3' src='Imágenes/EscuelasViajeras3.png' alt='Escuelas Viajeras'/>"
+                },
+                {
+                    "id": "2",
+                    "date": "18 de junio de 2010",
+                    "title": "Fin de mis estudios de primaria.",
+                    "description": "<p class='paragraph1'>Aquel día, yo y mis compañeros concluimos nuestros estudios al acabar 6º de primaria. He aprobado todo. A la semana siguiente, nuestros profesores (y también ex-profesores) nos hicieron un homenaje en nuestro recuerdo de haber estado allí estudiando durante los 9 años que unen preescolar con primaria.</p><img class='image1' src='Imágenes/YoEnMisUltimosMesesEnPrimaria.png' alt='Yo en mis últimos meses en primaria con mis compañeros'/>"
+                },
+                {
+                    "id": "3",
+                    "date": "17 de septiembre de 2010",
+                    "title": "Inicio de mis estudios de la ESO.",
+                    "description": "<p class='paragraph1'>Tras acabar primaria, continuo mi formación inciando mis estudios en secundaria en el instituto <a href='https://edu.xunta.gal/centros/iesmaximinoromerodelema'>IES Maximino Romero de Lema</a>, en la misma localidad, que afortunadamente me marcó casi toda una era estudiantil. Lo verás al final después de finalizar mis últimos estudios.</p><img class='image1' src='Imágenes/InstitutoDondeEstudie.png' alt='Instituto donde estudié'/>"
+                },
+                {
+                    "id": "4",
+                    "date": "Del 9 al 14 de mayo de 2015",
+                    "title": "Excursión de fin de curso de 4º de ESO a Londres.",
+                    "description": "<p class='paragraph1'>Antes de terminar la ESO, en este último curso, hemos planeado recaudar dinero para viajar a Londres durante casi una semana.</p><img class='image1' src='Imágenes/BigBen.png' alt='El Big Ben'/><p class='paragraph2'>Allí, lo mismo que en Madrid en 2009, hicimos recorrido por todos lo encantos culturales de la ciudad, entre ellos, el símbolo que todos conecemos de Londres (el Big Ben), el museo británico, el museo de arte natural, la plaza de Trafalgar con la columna de Nelson, y el museo de la galería nacional.</p><img class='image2' src='Imágenes/YoEnLondres.png' alt='Yo en Londres'/><p class='paragraph3'>Visitamos también los prinpales parques recreativos, vimos el cambio de guardia en el palacio de Buckingham, que se hace cada miércoles (nosotros estuvimos sólo media hora, porque duraba 8 horas el evento semanal), visitamos el estudio musical de los Beatles en Abbey Road, vimos un partido en directo del Chelsea en Wembley, nos subimos a la noria del London Eye y hasta tuvimos la suerte de ver en directo como se abría el puente de la torre al pasar un catamarán con una larga astilla.</p><img class='image3' src='Imágenes/PuenteDeLaTorreAbriendose.png' alt='El puente de la torre abriéndose'/>"
+                },
+                {
+                    "id": "5",
+                    "date": "22 de junio de 2015",
+                    "title": "Fin de mis estudios de la ESO.",
+                    "description": "<p class='paragraph1'>Tras años duros de estudio, con esfuerzo y dedicación, completé los 4 cursos de la ESO con alguna repetición por el medio, materias pendientes de aprobar y estando en un ciclo especial aislado con unos pocos compañeros en 3º y 4º.</p><img class='image1' src='Imágenes/RecuerdosEnLaESO1.png' alt='Recuerdos en la ESO'/><p class='paragraph2'>El ciclo se llama Proyecto de Diversificación Curricular (PDC), y es más que nada ámbitos particulares de estudio para personas con dislexia y alto déficit de atención, entre otros problemas que puede haber entre alumnos a la hora de estudiar.</p><img class='image2' src='Imágenes/RecuerdosEnLaESO2.png' alt='Recuerdos en la ESO'/><p class='paragraph3'> Las materias de lengua, geografía e historia, ámbito linguístico; las materias de matemáticas, ciencias y tecnología, ámbito científico. Pero gracias a ese proyecto, esfuerzos y el trabajo que realicé día tras día, aprendí a que por poco que sea el esfuerzo a veces, todo ayuda a superar lo que uno quiere y desea. Tras eso aprobé todo y no he dejado nada pendiente.</p><img class='image3' src='Imágenes/RecuerdosEnLaESO3.png' alt='Recuerdos en la ESO'/>"
+                },
+                {
+                    "id": "6",
+                    "date": "Del 7 al 12 de julio de 2015",
+                    "title": "Viaje a París con mis padres.",
+                    "description": "<p class='paragraph1'>Como recompensa de haber aprobado todo y haber sacado la ESO, desde el año pasado a esta fecha, propuse a mis padres que si aprobase todo el año siguiente, me llevarían de viaje a la ciudad de la luz, es decir, a París.</p><img class='image1' src='Imágenes/YoconmispadresenParis1.png' alt='Yo con mis padres en París'/><p class='paragraph2'>La propuesta se cumplió al final e hicimos las maletas el día anterior para irnos de viaje. Un día estuvimos en el museo del Louvre, otro día hicimos el recorrido en catamarán por el Río Sena y ver la Torre Eiffel, otro día estuvimos visitando Notre Dame, otro día estuvimos en la iglesia de Montmatre junto con el barrio artístico de la ciudad, y para terminar pasamos por el palacio Garnier viendo cortos y obras de estilo barroco.</p><img class='image2' src='Imágenes/YoconmispadresenParis2.png' alt='Yo con mis padres en París'/>"
+                },
+                {
+                    "id": "7",
+                    "date": "15 de septiembre de 2015",
+                    "title": "Inicio de mis estudios de Bachillerato.",
+                    "description": "<p class='paragraph1'>Tras terminar la ESO, intenté seguir mis estudios haciendo el Bachillerato, en el mismo instituto. Desgraciadamente he fracasado, ya que me tocaba estudiar todos los conceptos tanto importantes como no importantes de todas las materias. Se me hizo todo cuesta arriba y al final sólo aprobé las matemáticas, la educación física y las artes escénicas, una materia especial impartida por el director del instituto alternativa a la materia de religión.<br/><br/>En la imagen, yo con mis compañeros comunicando a <a href='https://www.lavozdegalicia.es/carballo'>La Voz de Galicia</a> la preparación de un evento para estrenar la película \"A casa da Luz\", desde la materia especial ofertada por el centro.</p><img class='image1' src='Imágenes/Preparaciondeuneventodesdelamateriaespecial.png' alt='Preparación de un evento desde la materia especial' />"
+                },
+                {
+                    "id": "8",
+                    "date": "Del 13 al 16 de mayo de 2016",
+                    "title": "Excursión musical y cultural al País Vasco.",
+                    "description": "<p class='paragraph1'>Al estar inscrito a artes escénicas, yo y mis compañeros colaboramos en el inicio del proyecto Regueifesta, un proyecto dedicado a fomentar y recuperar la tradición de la \"regueifa\", que viene siendo como estrofas cantadas al azar de manera improvisada.</p><img class='image1' src='Imágenes/EnElPaisVasco.png' alt='Baile y música en un pueblo del País Vasco'/><p class='paragraph2'>Con este proyecto, nosotros, alumnos del instituto de Vila de Cruces y un grupo allegado de caboverdianos de Foz fuimos de viaje a varios lugares cercanos a Bilbao para compartir nuestro estilo de música tradicional con el estilo de música tradicional del País Vasco.</p><video controls class='image2' src='Imágenes/VídeoPaísVasco1.mp4' alt='Regueifando en el País Vasco'></video><p class='paragraph3'>Existe también la tradición de solares en el País Vasco, que sería relativo a lo de la \"regueifa\" cantado en euskera.</p><video controls class='image3' src='Imágenes/VídeoPaísVasco2.mp4' alt='Fiesta a pie de calle en un pueblo del País Vasco'></video>"
+                },
+                {
+                    "id": "9",
+                    "date": "20 de mayo de 2016",
+                    "title": "Participación en el programa Luar Nº 1036 de la Televisión de Galicia.",
+                    "description": "<p class='paragraph1'>Después de regresar de nuestro viaje del País Vasco, asistimos como invitados al programa Luar de la TVG, dirigido por Gayoso, para mostrar y recordar tanto al presentador como al equipo del programa la cultura de la regueifa y los eventos que se hicieron años atrás con la tradición en directo en el mismo programa.</p><img class='image1' src='Imágenes/YoenLuar1.png' alt='Yo en Luar junto a Gayoso'/><p class='paragraph2'>Luego actuamos con una canción que preparamos a lo largo del curso dedicada a la regueifa. En el programa, coincidimos con grupos conocidos de la música española y latina de diversos géneros, entre ellos los Chunguitos, el trío los Panchos y Kiko y Shara.</p><img class='image2' src='Imágenes/YoenLuar2.png' alt='Actuando en directo en Luar'/>"
+                },
+                {
+                    "id": "10",
+                    "date": "22 de junio de 2016",
+                    "title": "Fin de mis estudios de Bachillerato.",
+                    "description": "<p class='paragraph1'>Tras el fracaso del curso y las bajas calificaciones que obtuve (quitando las que aprobé), decidí no presentarme más a exámenes y por lo tanto dejé de lado el Bachillerato. De hecho, me recomendaron que hiciera ciclos o FPs a partir de ahora para no quedarme atrás en la formación. Gracias a eso, me matriculé en el ciclo de Informática que había en el instituto.</p>"
+                },
+                {
+                    "id": "11",
+                    "date": "15 de septiembre de 2016",
+                    "title": "Inicio de mis estudios del Ciclo de Grado Medio de Sistemas Microinformáticos y Redes de la rama de Informática.",
+                    "description": "<p class='paragraph1'>Aquí empecé mi nueva etapa. Al tener por lo menos acabada la ESO, quedé admitido para realizar mi primera FP de Informática. Es el Ciclo de Grado Medio de Sistemas Microinformáticos y Redes de la rama de Informática.</p><img class='image1' src='Imágenes/WindowsYLinux.png' alt='Windows y Linux'/><p class='paragraph2'>Aprendí a montar desde cero un ordenador, a trabajar con aplicaciones ofimáticas y de Internet, gestionar redes y montar cables de red, trabajar con máquinas virtuales y comandos de sistemas Windows y Linux, diseñar y crear sitios web básicos desde cero, desplegar servicios y conexiones de red.</p><img class='image2' src='Imágenes/MontandoOrdenador.png' alt='Montando un ordenador con mis compañeros de clase'/><p class='paragraph3'> También tuve dos materias de formación y orientación laboral y empresa e iniciativa emprendedora, y aprendí a a realizar y calcular nóminas, contar de días cotizados a la Seguridad Social, prevenir riesgos laborales y montar mi propio negocio emprendedor, entre otros.</p><img class='image3' src='Imágenes/TerminalLinux.png' alt='Terminal de comandos de Linux'/>"
+                },
+                {
+                    "id": "12",
+                    "date": "5 de diciembre de 2017",
+                    "title": "Obtención del carnet de conducir.",
+                    "description": "<p class='paragraph1'>Obtención del Permiso B de carnet de conducir de la mano la <a href='https://www.paxinasgalegas.es/samin-467162em.html'>autoescuela Samín</a> tras 3 intentos teóricos y 7 prácticos.</p><img class='image1' src='Imágenes/PermisoB.png' alt='L Novel'/>"
+                },
+                {
+                    "id": "13",
+                    "date": "Del 27 de septiembre al 05 de diciembre de 2019",
+                    "title": "Primeras prácticas formativas en empresa en el ayuntamiento de Zas.",
+                    "description": "<p class='paragraph1'>Tras aprobar todas las materias, antes de concluir el ciclo, hice mis primeras práticas formativas en empresa en el <a href='https://www.concellodezas.org'>ayuntamiento de Zas</a>, donde está situado mi pueblo.</p><img class='image1' src='Imágenes/MunicipioDeZas.png' alt='Municipio de Zas'/><p class='paragraph2'>Aquí realicé formularios para solicitudes y trámites, colaboré en eventos creados por el ayuntamiento, gestioné datos particulares e hice escaneos de documentos y catálogo de patrimonio.</p><img class='image2' src='Imágenes/EscudoMunicipal.png' alt='Escudo Municipal'/>"
+                },
+                {
+                    "id": "14",
+                    "date": "19 de diciembre de 2019",
+                    "title": "Fin de mis estudios del Ciclo de Grado Medio de Sistemas Microinformáticos y Redes de la rama de Informática en el instituto.",
+                    "description": "<p class='paragraph1'>Tras acabar las prácticas en empresa, he terminado con éxito el ciclo y he obtenido la certificación académica correspondiente.</p>"
+                },
+                {
+                    "id": "15",
+                    "date": "20 de diciembre de 2019",
+                    "title": "Inscripción al paro.",
+                    "description": "<p class='paragraph1'>Tras terminar el ciclo, me he apuntado a las listas del paro de la Xunta de Galicia como demandante de empleo.</p><img class='image1' src='Imágenes/PáginaDeDemandantesDeEmpleo.png' alt='Página de demandantes de empleo de la Xunta de Galicia'/>"
+                },
+                {
+                    "id": "16",
+                    "date": "3 de febrero de 2020",
+                    "title": "Inicio de mi primer curso de formación ocupacional de Confección y Publicación de Páginas Web en Bertamiráns.",
+                    "description": "<p class='paragraph1'>Aquí empecé a realizar mi primer curso de formación ocupacional para personas desocupadas de Confección y Publicación de Páginas Web financiado por el INEM y la Xunta de Galicia en el centro U.A.F. Ames, en Bertamiráns.</p><img class='image1' src='Imágenes/UAFAmes.png' alt='U. A. F. Ames'/><p class='paragraph2'>En este curso de 560 horas formativas y 80 horas de prácticas en empresa trabajé principalmente en la estructura, en el diseño y la funcionalidad de la web. Conocí los elementos HTML y CSS a fondo, el lenguaje front JavaScript, el lenguaje back PHP y la inclusión datos registrados en tablas de bases de datos MySQL en la web. Al final hice mejoras de una web prediseñada en el servidor de WordPress.</p>"
+                },
+                {
+                    "id": "17",
+                    "date": "13 de marzo de 2020",
+                    "title": "Parón temporal del curso debido a la pandemia de COVID-19.",
+                    "description": "<p class='paragraph1'>Todo iba bien en el curso, pero claro, fíjate bien en el año si lo recuerdas (<b>2020</b>). Sí. El año en que estalló y nos vino lo que le llamaría yo el virus del siglo (por ahora). La del coronavirus COVID-19.</p><img class='image1' src='Imágenes/Coronavirus.png' alt='Coronavirus COVID-19'/><p class='paragraph2'>Aquel día, como todo el mundo, tuve que hacer parón del curso y cumplir el confinamiento en casa debido a la primera ola de contagios. La cosa al principio se prometió en que iba a durar sólo 2 semanas y desgraciadamente se prolongó hasta 3 meses.</p><img class='image2' src='Imágenes/Confinamiento.png' alt='Confinamiento'/><p class='paragraph3'>En mi caso estuve sin hacer nada del curso durante mínimo 3-4 meses ininterumpidos.</p>"
+                },
+                {
+                    "id": "18",
+                    "date": "14 de julio de 2020",
+                    "title": "Retorno al curso de formación ocupacional.",
+                    "description": "<p class='paragraph1'>Tras los primeros y duros meses de confinamiento de la pandemia, cuando todo ya parecía haber regresado a la \"nueva normalidad\" propuesta por el gobierno, al fin y al cabo tuve la suerte de retomar las clases del curso de formación.</p><p class='paragraph2'>Hicimos un resumen de lo que hemos hecho hasta aquel momento de corte y seguir con el resto del contenido de la formación.</p>"
+                },
+                {
+                    "id": "19",
+                    "date": "Del 18 de octubre de 2020 al 12 de noviembre de 2020",
+                    "title": "Prácticas formativas en empresa del curso de formación en INVBIT Diseño y Desarrollo Web S.L.",
+                    "description": "<p class='paragraph1'>Al acabar las clases de formación el día anterior, comencé las prácticas formativas del curso asignadas en la empresa INVBIT Diseño y Desarrollo Web S.L., en el polígono del Tambre, en Santiago de Compostela.</p><img class='image1' src='Imágenes/INVBIT.png' alt='INVBIT Diseño y Desarrollo Web S.L.'/><p class='paragraph2'>Aquí realicé tareas simples de crear páginas web sólo en HTML y CSS, y copiarlas en un servidor web de WordPress. Además colaboré en el desarrollo web alojado en WordPress de una tienda del camino de Santiago llamado \"<a href='https://www.ocaminoempezagora.es/'>O camiño empeza agora</a>\".</p><img class='image2' src='Imágenes/OCamiñoEmpezaAgora.png' alt='Proyecto Web O Camiño empeza agora'/><p class='paragraph3'>Aquí también, como era de esperar, me pilló a mí y a todos por sorpresa la segunda oleada de contagios de la pandemia del COVID, y tuve que estar los últimos días trabajando desde casa.</p><img class='image3' src='Imágenes/Confinamiento.png' alt='Confinamiento otra vez'/>"
+                },
+                {
+                    "id": "20",
+                    "date": "18 de noviembre de 2020",
+                    "title": "Fin de mi primer curso de formación ocupacional.",
+                    "description": "<p class='paragraph1'>Después de terminar las prácticas, estuve los días del curso haciendo las clases transversales (por ser obviamente el primer curso de formación ocupacional que hice) y después de ello, terminé por fin el curso con la obtención del título correspondiente y verificado por el centro y la Xunta de Galicia.</p><p class='paragraph2'>Debería de haber terminado el curso el 27 de julio, pero a pesar de los confinamientos y restricciones que se plantaron por culpa de la pandemia, se terminó justo este día.</p>"
+                },
+                {
+                    "id": "21",
+                    "date": "15 de septiembre de 2021",
+                    "title": "Inicio de mis estudios del Ciclo de Grado Superior de Desarrollo de Aplicaciones Web de la rama de Informática en el instituto.",
+                    "description": "<p class='paragraph1'>Meses después de superar las olas de contagios y vacunarme contra el COVID, regresé a mi instituto para matricularme y hacer el Ciclo Superior de DAW (Desarrollo de Aplicaciones Web). Aprendí a trabajar en entornos de desarollo tanto de diseño como en programación, sobre todo en programación. Empecé aprendiendo a programar en Java y crear esquemas conceptuales de bases de datos. Al mismo tiempo aprendí a crear estructuras web HTML y extensiones XML de manera profesional mediante lenguajes de marcas.</p><img class='image1' src='Imágenes/ProgramaEnJava.png' alt='Programa en Java'/><p class='paragraph2'>También tuve varias materias casi con el mismo contenido que aprendí en el otro ciclo, ya que había compañeros en clase que no hicieron previamente el ciclo medio. En mi caso, sí. En el segundo curso, aprendí a gestionar datos de la base de datos para mostrarlos en páginas web y usar más a fondo los estilos CSS que nunca he conocido. También aprendí a trabajar cómodamente con lenguajes front y back hasta con los ya conocidos JavaScript y PHP.</p><p class='paragraph3'>Este ciclo es de régimen dual, lo que significa que en el primer curso, son 8 meses de clases y 4 de prácticas formativas en empresa, y en el segundo curso, 7 meses de clases y 5 de prácticas.</p>"
+                },
+                {
+                    "id": "22",
+                    "date": "Del 2 de mayo de 2022 al 31 de agosto de 2022",
+                    "title": "Primeras prácticas formativas en empresa del Ciclo Superior en CINFO Contenidos Informativos S.L.",
+                    "description": "<p class='paragraph1'>En esta etapa, hice mis primeras prácticas del ciclo en la empresa CINFO Contenidos Informativos S.L., en el complejo universitario de Elviña, en A Coruña (actualmente se han trasladado a donde estaba la fábrica de armas, en el barrio de Eirís).</p><img class='image1' src='Imágenes/EmpresaCINFO.png' alt='Empresa CINFO'/><p class='paragraph2'>En los primeros 2 mmeses, realicé tareas de soporte como configuración de hardware y redes, manejo de camaras instaladas en estadios y polideportivos, automatización de procesos y rotación de archivos. Y en los últimos 2 meses estuve trabajando desde casa en proyectos de programación y gestión de datos desarrollados en Java.</p><img class='image2' src='Imágenes/CamarasCINFO.png' alt='Cámaras CINFO'/>"
+                },
+                {
+                    "id": "23",
+                    "date": "15 de abril de 2023",
+                    "title": "Plan para la realización del proyecto web de fin de ciclo llamado Bar Manola.",
+                    "description": "<p class='paragraph1'>Antes de terminar las últimas clases del ciclo, nos mandaron crear nuestro proyecto web de fin de ciclo. Yo elegí hacer un sitio web para la cafetería integrada del instituto. Lo llamé Bar Manola porque había un cartel pintado en un mural que ponía \"BAR MANOLA\"</p><img class='image1' src='Imágenes/BarManola.png' alt='Logo Bar Manola'/><p class='paragraph2'>Es un proyecto en el que, por ejemplo, tú como cliente sólo puedes ver los productos y la cantidad disponible que hay pero no los puedes comprar. Sólo la dueña del bar puede comprar X unidades de producto al proveedor correspondiente. También tú puedes ver la noticias que se publican exclusivamente del bar, la plantilla de empleados del bar y reservar una mesa para la hora de comer en el que eliges un plato, una bebida y un petisco. El bar también funciona como restaurante únicamente los lunes y los miércoles, ya que en esos días de la semana hay clases por la tarde.</p><img class='image2' src='Imágenes/ReservandoPlatoyMesaEnBarManola.png' alt='Reservando plato y mesa en Bar Manola'/>"
+                },
+                {
+                    "id": "24",
+                    "date": "Del 24 de abril de 2023 al 31 de agosto de 2023",
+                    "title": "Segundas y últimas prácticas formativas en empresa del Ciclo Superior en CINFO Contenidos Informativos S.L.",
+                    "description": "<p class='paragraph1'>En esta etapa, hice mis últimas prácticas del ciclo en la misma empresa.</p><img class='image1' src='Imágenes/EmpresaCINFO.png' alt='Empresa CINFO'/><p class='paragraph2'>Estuve trabajando como desarrollador frontend y realicé tareas de crear componentes con el framework ReactJS en el que hice barras de progreso, herramientas básicas de software, menús de navegación, etc. Luego, colabore en hacer mejoras a los sitios web locales de teleoperadoras móviles, entre ellas Mundo R (nuestra operadora local), Euskaltel (operadora del País Vasco) o Telecable (operadora de Asturias).</p><img class='image2' src='Imágenes/EjercicioEnReact.png' alt='Ejercicio en ReactJS'/><p class='paragraph3'>Durante este tiempo también estuve preparando mi proyecto de fin de ciclo.</p>"
+                },
+                {
+                    "id": "25",
+                    "date": "6 de septiembre de 2023",
+                    "title": "Presentación del proyecto web fin de ciclo Bar Manola.",
+                    "description": "<p class='paragraph1'>Tras terminar las últimas prácticas, me tocó exponer mi proyecto final bien preparado y documentado. Hice una buena presentación, también un poco pesada por momentos porque contaba como una hora y madia (o dos horas) para explicar un poco de que va y ver como funciona la aplicación y me tuvieron que cortar porque no tenía mucho tiempo, pero aún así conseguí que la exposición fuese un éxito demostrando como funcionaba el sitio web. Gracias a eso terminé aprobando y asegurando mi esperado título de Técnico Superior.</p><img class='image1' src='Imágenes/PresentaciónDelProyectoBarManola.png' alt='Presentación del proyecto Bar Manola'/>"
+                },
+                {
+                    "id": "26",
+                    "date": "18 de septiembre de 2023",
+                    "title": "Fin de mis estudios del Ciclo de Grado Superior de Desarrollo de Aplicaciones Web de la rama de Informática en el instituto.",
+                    "description": "<p class='paragraph1'>Tras el éxito de mi proyecto web de fin de ciclo. Obtuve la titulación correspondiente y aquí ya he dado por concluida la era estudiantil en mi instituto. Actualmente voy de cuando en vez al instituto a hacer visitas a mis profesores.</p>"
+                },
+                {
+                    "id": "27",
+                    "date": "20 de noviembre de 2023",
+                    "title": "Inicio de mi segundo curso de formación ocupacional.",
+                    "description": "<p class='paragraph1'>Aquí empecé a realizar mi segundo curso de formación ocupacional para personas desocupadas de Programación de Sistemas Informáticos financiado por el INEM y la Xunta de Galicia en el centro de formación Fundación Nortempo, en A Coruña.</p><img class='image1' src='Imágenes/FundaciónNortempo.png' alt='Fundación Nortempo'/><p class='paragraph2'>En este curso de 590 horas formativas y 80 horas de prácticas en empresa trabajé principalmente en estudiar los principales componentes informáticos, praticar los sistemas de numeración (binario, octal, decimal y hexadecimal), y a programar en lenguajes C (ó ANSI C) y Java.</p><p class='paragraph3'>Usé máquinas virtuales para la programación. Hice tareas de programación estándar en C y programación profesional y orientada a objetos en Java.</p>"
+                },
+                {
+                    "id": "28",
+                    "date": "Del 3 al 22 de abril de 2024",
+                    "title": "Prácticas formativas en empresa del curso de formación en Grupo Nortempo ETT.",
+                    "description": "<p class='paragraph1'>Al acabar las clases de formación, comencé las prácticas formativas del curso asignadas en la empresa Grupo Nortempo ETT, cerca del complejo universitario de Elviña, en A Coruña.</p><p class='paragraph2'>Aquí realicé tareas simples de actualizar y configurar software tanto en ordenadores como en portátiles para su exportación a colegios y empresas. Además coleccioné equipos en el almacén clasificando los que tenían todos los componentes de los que les faltan, por ejemplo, memoria RAM, disco duro o tarjeta gráfica, entre otros.</p>"
+                },
+                {
+                    "id": "29",
+                    "date": "22 de abril de 2024",
+                    "title": "Fin de mi segundo curso de formación ocupacional de Programación de Sistemas Informáticos en A Coruña.",
+                    "description": "<p class='paragraph1'>Justo en el momento de acabar las prácticas, concluí al mismo tiempo el curso de formación obteniendo el título correspondiente y verificado por la Xunta de Galicia.</p>"
+                },
+                {
+                    "id": "30",
+                    "date": "11 de junio de 2024",
+                    "title": "Primera asistencia a charlas de los Polos de Emprendimiento de la Xunta de Galicia.",
+                    "description": "<p class='paragraph1'>Recomendado por un amigo experto en marketing digital, asistí a la primera charla de empredimiento ofrecida, en el que se trataba de \"Vender\", es decir, qué empresa o negocio tienes y qué vendes.</p><img class='image1' src='Imágenes/WebPoloEmprendementoCoristanco.png' alt='Web del Polo de Emprendimiento de Coristanco'/><p class='paragraph2'>Yo en aquel momento no tenía definido una empresa o negocio y tampoco lo tengo hecho a día de hoy, pero me ha dado la idea de montar un sitio web en Internet en el que puedo publicar mis proyectos web que tengo hechos hasta ahora.</p><p class='paragraph3'>Simplemente le dije al que impartía la charla que \"<em>tengo un negocio en el que desarrollo páginas web y las vendo a los clientes a un precio razonable...</em>\".</p>"
+                },
+                {
+                    "id": "31",
+                    "date": "24 de junio de 2024",
+                    "title": "Creación y lanzamiento de mi sitio web en Internet:<a href='https://www.blascoswebdeveloperstudio.com'>Blasco's Web Developer Studio</a>",
+                    "description": "<p class='paragraph1'>Durante días atras después de la charla comencé crear mi sitio web desde el servidor de WIX hasta esta fecha en la que por fin pude comprar el dominio en Internet y publicar la web teniendo todos mis proyectos actualizados y al día.</p><img class='image1' src='Imágenes/BlascosWebDeveloperStudio.png' alt='Logo Blasco's Web Developer Studio'/><p class='paragraph2'>Este proyecto también viene de la idea de incluír en mi CV un portafolio con proyectos hechos</p><img class='image2' src='Imágenes/WebBlascosDeveloperStudio.png' alt='Web Blasco's Web Developer Studio'/>"
+                },
+                {
+                    "id": "32",
+                    "date": "8 de noviembre de 2024",
+                    "title": "Inscripción a las clases virtuales de la VII edición del Xuventude Mentoring na Empresa.",
+                    "description": "<p class='paragraph1'>Desde el Polo de Emprendimiento me inscribieron en la VII edición de Xuventude Mentoring na Empresa para realizar tanto tareas de carta de presentación, Currículum, LinkedIn, etc. como prácticas en empresa en Carballo.</p>"
+                },
+                {
+                    "id": "33",
+                    "date": "Del 11 de noviembre de 2024 al 10 de febrero de 2025",
+                    "title": "Prácticas formativas en empresa de la VII edición del Xuventude Mentoring na Empresa en E-Pulse Servicios de Internet S.L. en Carballo.",
+                    "description": "<p class='paragraph1'>En estas prácticas me he especializado en diseño y desarrollo web principalmente aprendiendo a optimizar código y guardar los scripts de programación como funciones en archivos a parte.</p><img class='image1' src='Imágenes/EPulse.png' alt='Empresa E-Pulse Servicios de Internet S.L.'/><p class='paragraph2'>También hice tareas de empaquetación de paquetes informáticos en el almacén estilo Amazon, es decir, tener una lista impresa de productos que desea el cliente como pedido y guardar los productos en cajas para su posterior embalaje y recogida para la exportación.</p><img class='image2' src='Imágenes/EmpaquetandoPedidos.png' alt='Empresa E-Pulse Servicios de Internet S.L.'/>"
+                },
+                {
+                    "id": "34",
+                    "date": "12 de febrero de 2025",
+                    "title": "Fin de las clases virtuales de la VII edición del Xuventude Mentoring na Empresa.",
+                    "description": "<p class='paragraph1'>Al terminar las prácticas, se termina la VII edición del Xuventude Mentoring na Empresa. En los últimos días de prácticas pedí una valoración escrita como informe a mi jefe de la empresa para enviarlo a mi asesor del Polo de Emprendimiento.</p>"
+                },
+                {
+                    "id": "35",
+                    "date": "Del 28 de febrero de 2025 al 31 de marzo de 2025",
+                    "title": "Primer contrato laboral como desarrollador auxiliar de diseño web en Obradoiros Soluciones TIC, también en Carballo.",
+                    "description": "<p class='paragraph1'>En esta empresa, hice tareas de mejoras de diseño de sitios web de eucaristías y obispalía arreglando bloques y programando entradas de blog.</p><img class='image1' src='Imágenes/ObradoirosSolucionesTIC.png' alt='Obradoiros Soluciones TIC'/><p class='paragraph2'>También hice tareas de transporte de componentes de hardware y periféricos a colegios y empresas y realicé configuraciones de software y red en colegios e institutos de la zona.</p><img class='image2' src='Imágenes/WebMondonedoFerrol.png' alt='Web diocesana Mondoñedo-Ferrol'/>"
+                },
+                {
+                    "id": "36",
+                    "date": "Del 1 al 4 de abril de 2025",
+                    "title": "Segundo contrato laboral como programador web en CEO DIXOMEDIXOME S.L. en Cee.",
+                    "description": "<p class='paragraph1'>Después de estar en esta última empresa en Carballo, estuve en esta de Cee y sólo durante 4 días. En estos 4 días estuve aprendiendo a crear plugins para su uso en PHP utilizando el gestor de facturaciones FacturaScripts.</p><img class='image1' src='Imágenes/CEODIXOMEDIXOME.png' alt='CEO DIXOMEDIXOME S.L.'/><p class='paragraph2'>Iba también a trabajar en el diseño web CSS usando Bootstrap, pero por motivos personales del jefe (diciendo que \"no he pasado el periodo de prueba\"), no pudo ser. Y me acabó despidiendo con el finiquito correspondiente por días trabajados. Todo apunta para cubrir deudas para pagar las subvenciones, o algo así según dicen mi padres.</p><img class='image2' src='Imágenes/PluginsFacturaScripts.png' alt='Plugins de FacturaScripts'/>"
+                },
+                {
+                    "id": "37",
+                    "date": "15 de abril de 2025",
+                    "title": "Plan e inicio del proyecto web Refuxios do Atlántico.",
+                    "description": "<p class='paragraph1'>Desde esta fecha hasta hoy estoy trabajando en el proyecto web Refuxios do Atlántico, un proyecto en el que se registran apartamentos turísticos para alquilarlos a turistas durante los periodos estivales (Semana Santa, verano, Navidad, Carnaval y puentes festivos).</p><img class='image1' src='Imágenes/RefuxiosDoAtlántico.png' alt='Refuxios Do Atlántico'/>"
+                },
+                {
+                    "id": "38",
+                    "date": "24 de julio de 2025",
+                    "title": "Plan, inicio y mejoras del sitio web en la empresa Elías Inmobiliaria de mi pueblo.",
+                    "description": "<p class='paragraph1'>Desde esta fecha hasta hoy estoy trabajando como autónomo y asistente en la empresa Elías Inmobiliaria en mi pueblo, una inmobiliaria que se encarga de vender y alquilar pisos, casas, fincas, garajes y locales a los clientes en toda la zona de la Costa da Morte.</p><img class='image1' src='Imágenes/ElíasInmobiliaria.png' alt='Elías Inmobiliaria'/><p class='paragraph2'>Mis funciones son mejorar el diseño del sitio web, gestionar datos de propiedades y actualizar el software de los equipos.</p><img class='image2' src='Imágenes/WebElíasInmobiliaria.png' alt='Web Elías Inmobiliaria'/>"
+                },
+                {
+                    "id": "39",
+                    "date": "31 de octubre de 2025",
+                    "title": "Inscripción a la formación laboral de la VIII edición del Xuventude Mentoring na Empresa.",
+                    "description": "<p class='paragraph1'>Desde esta fecha hasta hoy estoy asistiendo a clases virtuales y presenciales de la VIII edición del Xuventude Mentoring na Empresa.</p><img class='image1' src='Imágenes/ClasesXuventudeMentoring.png' alt='Clases de Xuventude Mentoring'/><p class='paragraph2'>Son clases en las que aprendes a abrirte al mundo laboral, a recordar grandes éxitos que viviste, a crear y profesionalizar tu CV y CANVAS, a motivarte, liderar y tabajar en equipo, entrenando oratorias, entre otros.</p>"
+                },
+                {
+                    "id": "40",
+                    "date": "28 de noviembre de 2025",
+                    "title": "Asistencia al evento Xuventude na Onda.",
+                    "description": "<p class='paragraph1'>En esta fecha asistí al evento Xuventude na Onda en la Ciudad de la Cultura de Santiago de Compostela en el que habia conferencias, conciertos, ferias de buscar empleo en Galicia y fuera de Galicia, mercadillo con los mejores productos gastronómicos (quesos, vinos, etc.) y mucho más.</p><img class='image1' src='Imágenes/XuventudeNaOnda.png' alt='Xuventude Na Onda'/><p class='paragraph2'>Tuve suerte tanto de ver al gran cómico Touriñan en persona como de conocer en persona a mi tutora (Luisa), a los profesores de los cursos y a mis compañeros tanto de mi grupo como el resto de chicos que estaban realizando el programa de Xuventude Mentoring.</p>"
+                },
+                {
+                    "id": "41",
+                    "date": "?? de enero de 2026",
+                    "title": "Terminación del proyecto de Elías Inmobiliaria.",
+                    "description": "<p class='paragraph1'>El año que viene, después de Navidad, espero haber terminado de mejorar el sitio web de la empresa inmobiliaria.</p><img class='image1' src='Imágenes/WebElíasInmobiliaria.png' alt='Web Elías Inmobiliaria'/>"
+                },
+                {
+                    "id": "42",
+                    "date": "?? de enero de 2026 al ¿?? de ?? de 2026?",
+                    "title": "Próximo contrato o prácticas formativas en la empresa Balidea de A Coruña o Santiago de Compostela.",
+                    "description": "<p class='paragraph1'>Antes del 15 de diciembre espero haber mandado a Luisa todos los requisitos al próximo contrato o prácticas formativas en la empresa Balidea de A Coruña o Santiago de Compostela.</p><img class='image1' src='Imágenes/BALIDEA.png' alt='BALIDEA'/>"
+                },
+                {
+                    "id": "43",
+                    "date": "?? de junio de 2026",
+                    "title": "Terminación y lanzamiento del proyecto web de Refuxios do Atlántico.",
+                    "description": "<p class='paragraph1'>El año que viene, antes del verano, espero haber terminado de diseñar el proyecto web Refuxios do Atlántico y tener mi sitio web y proyectos actualizados.</p><img class='image1' src='Imágenes/RefuxiosDoAtlántico.png' alt='Refuxios Do Atlántico'/>"
+                }
+            ];
+        </script>
+        <header class="biography">
+            <div class="profile">
+                <img src="Imágenes/Yo.png" width="100%" alt="Blasco Rodríguez Porta"/>
+            </div>
+            <div class="summary">
+                <h1>Blasco Rodríguez Porta</h1>
+                <p>
+                    <b>Blasco Rodríguez Porta</b> (<a href="https://es.wikipedia.org/wiki/A_Coruna">La Coruña</a>, 12 de agosto de 1997) es un desarrollador Full-Stack, 
+                    maquetador y programador web. 
+                </p>
+                <p>
+                    Se inició en el mundo profundo de la informática con el Ciclo de Grado Medio de Sistemas Microinformáticos y Redes en el centro 
+                    <a href="https://edu.xunta.gal/centros/iesmaximinoromerodelema">IES Maximino Romero de Lema</a> en 2016 cuando dejó de lado el Bachillerato, en el mismo centro, 
+                    ya que sus esfuerzos en esos estudios no eran suficientes, aunque por lo menos haya aprobado Matemáticas y Educación Física. En septiembre inició el nuevo 
+                    curso aprendiendo a conocer los principales componentes informáticos con la finalidad de proyectar un documento montando los componentes en la torreta de un 
+                    equipo informático. También aprendió a crear conectores de red y configurar equipos mediante nodos y direcciones IP.
+                </p>
+                <button id="readmore">READ MORE</button>
+            </div>
+        </header>
+        <section class="resume" id="resume">
+            <span class="closed1" id="closed1"><p>&#128473;</p></span>
+            <div class="profileresume">
+                <img src="Imágenes/Yo.png" width="100%" alt="Blasco Rodríguez Porta"/>
+            </div>
+            <div class="alltext">
+                <h1>Blasco Rodríguez Porta</h1>
+                <p>
+                    <b>Blasco Rodríguez Porta</b> (<a href="https://es.wikipedia.org/wiki/A_Coruna">La Coruña</a>, 12 de agosto de 1997) es un desarrollador Full-Stack, 
+                    maquetador y programador web que vive en el pueblo de Baio, en el municipio de Zas. 
+                </p>
+                <p>
+                    Se inició en el mundo profundo de la informática con el Ciclo de Grado Medio de Sistemas Microinformáticos y Redes en el centro <a href="https://edu.xunta.gal/centros/iesmaximinoromerodelema">IES Maximino Romero 
+                    de Lema</a> en 2016 cuando dejó de lado el Bachillerato, en el mismo centro, ya que sus esfuerzos en esos estudios no eran suficientes, aunque por lo menos 
+                    hubiera aprobado Matemáticas y Educación Física. En septiembre inició el nuevo curso aprendiendo a conocer los principales componentes informáticos con 
+                    la finalidad de proyectar un documento montando los componentes en la torreta de un equipo informático. También aprendió a crear conectores de red y 
+                    configurar equipos mediante nodos y direcciones IP.
+                </p>
+                <p>
+                    Aquel mismo año conoció aplicaciones para gestionar máquinas virtuales y conocer a fondo las funciones y comandos de los sistemas operativos Windows y 
+                    Linux. De la misma manera conoció a fondo también las aplicaciones de oficina de <a href="https://es.libreoffice.org">LibreOffice</a>, destacando Writer, Calc, Impress y Base.
+                </p>
+                <p>
+                    Al igual que en el resto de centros donde se impartía este Ciclo de Grado Medio, también estudió la materia de Formación y Orientación Laboral para aprender
+                    a calcular nóminas mensuales, días de trabajo cotizados, prevención de riesgos, entre otros.
+                </p>
+                <p>
+                    Durante su estancia en el Ciclo Medio, tuvo que repetir el primer año ya que le quedaron tareas pendientes de aplicaciones, montaje de equipos y de 
+                    orientación laboral. En el siguiente curso, sólo asistió a esas clases de esas materias que le quedaron el año pasado.
+                </p>
+                <p>
+                    Entrado en el segundo y último curso del Ciclo Medio, empezó a conocer herramientas relacionadas con el mundo de la web, empezando con simples tareas de
+                    codificar páginas web en HTML y CSS, así como trabajar con servicios alojados en Internet, como WordPress, MediaWiki, Jommla y Moodle, entre otros.
+                    También aprendió a gestionar máquinas virtuales para implementar sistemas operativos y servicios en red, desde la manera de crear dos máquinas conectadas
+                    a un dominio en red y gestión de usuarios de Active Directory a gestión de servicios DNS, FTP, DHCP, servicios Web Apache e IIS y servicios de streaming.
+                    En este curso conoció modelos a seguir de seguridad informática como encriptaciones, llaves, códigos simétricos y asimétricos, etc. 
+                </p>
+                <p>
+                    Al igual que la Formación y Orientación Laboral, en este también estudió la materia de Empresa e Iniciativa Emprendedora para aprender
+                    a crear, gestionar y registrar un proyecto empresarial o de negocio en el registro mercantil.
+                </p>
+                <p>
+                    En septiembre del 2019, Blasco inicio sus primeras prácticas formativas en el <a href="https://www.concellodezas.org">Municipio de Zas</a>. Allí estuvo aprendiendo a diseñar formularios para realizar 
+                    trámites de solicitudes para proyectos así como escanear documentos y catálogos de patrimonio.
+                </p>
+                <p>
+                    En diciembre del mismo año (2019), junto al desenlace de las prácticas formativas, concluyó los estudios del Ciclo de Grado Medio.
+                </p>
+                <p>
+                    En febrero del 2020 siguió formándose en Cursos de Formación para desempleados haciendo el curso de Confección y Publicación de Páginas Web en la Unidad de Acción Formativa de Ames, en Bertamiráns,
+                    en el que desgraciadamente coincidió con el declive de pandemia de coronavirus COVID-19 en marzo de este mismo año. Iba a dar por perdido el curso pero en julio de este mismo año, cuando por lo 
+                    menos empezó a haber actividad en las calles, aunque fuese de manera controlada, tuvo suerte de seguir con este curso hasta el final con prácticas formativas en la empresa <a href="https://www.invbit.com">INVBIT 
+                    Diseño y Desarrollo Web</a>, en el Polígono Industrial del Tambre, en Santiago de Compostela.
+                </p>
+                <p>
+                    En la empresa INVBIT colaboró en crear entradas de blog y modificación de productos en la web de la tienda del Camino de Santiago "<a href="https://ocaminoempezagora.es/">O Camiño empeza agora</a>". También realizó simples 
+                    páginas web en HTML y CSS para luego copiarlos en servidores WordPress. 
+                </p>
+                <p>
+                    En septiembre del 2021 regresó al <a href="https://edu.xunta.gal/centros/iesmaximinoromerodelema">instituto</a> de su pueblo para hacer (e incluso estrenar) el Ciclo Superior de DAW (Desarrollo de Aplicaciones Web) en régimen Dual. Dual significa que durante los dos 
+                    años de formación hay clases y prácticas en empresa con la diferencia de que el primer año hay más clases de formación y el siguiente año más prácticas en empresa. Aquí aprendió a realizar esquemas 
+                    conceptuales para crear bases de datos, trabajar en entornos de desarrollo y programar de manera profesional en lenguajes como Java, JavaScript, JQuery, PHP y MySQL.
+                </p>
+                <p>
+                    En mayo del 2022 comienza sus primeras prácticas formativas del Ciclo Superior en la empresa <a href="https://www.cinfo.es">CINFO Contenidos Informativos</a>, integrada dentro del grupo <a href="https://www.clusterticgalicia.com/">Clúster TIC Galicia</a>. En este primer periodo
+                    trabajó en el sector de soporte durante dos meses realizando tareas de manejo de cámaras instaladas en estadios mediante la aplicación Grafana. Luego trabajó con la configuración de routes y hardware,
+                    rotación de ficheros en Linux, y automatización de procesos y nodos con Ansible. En los siguientes dos meses trabajó desde casa con el tema de programación y gestión de datos en Java. 
+                </p>
+                <p>
+                    En abril del 2023 comienza sus últimas prácticas formativas del Ciclo Superior en la misma empresa designada. En este último periodo trabajó en el sector de desarroladores Front-End realizando tareas
+                    de componentización web con el Framework ReactJS. Durante este tiempo también estuvo trabajando en las mejoras de los sitios web de Teleoperadores móviles como <a href="https://www.mundo-r.com">R</a>, <a href="https://www.euskaltel.com">Eusktaltel</a> o <a href="https://www.telecable.es">Telecable</a>, entre otros. 
+                    Al mismo tiempo esta preparando su proyecto web prediseñado para fin de ciclo Bar Manola dedicado al bar del instituto antes de ir a la empresa. En agosto de este año concluye sus prácticas en la empresa.
+                </p>
+                <p>
+                    En septiembre de este año expuso su proyecto web de fin de ciclo Bar Manola consiguiendo y asegurando el título correspondiente del Ciclo Superior (más información en la línea del tiempo).
+                </p>
+                <p>
+                    En noviembre del mismo año siguió formándose en Cursos de Formación para desempleados haciendo el curso de Programación de Sistemas Informáticos en <a href="https://www.fundacionnortempo.com/">Fundación Nortempo</a>, en el centro de A Coruña,
+                    en el que se profundizo más en el tema de programación en Java y también haciendo programas simples en lenguaje C (o lo que se llamaba antes ANSI C) con repaso de principales componentes informáticos y sistemas de numeración informáticas 
+                    (binario, octal, decimal y hexadecimal). Antes terminar el curso, en abril del siguiente año (2024), hizo las prácticas formativas en una de las empresas de trabajo temporal de <a href="https://www.nortempo.com">Grupo Nortempo</a>, a lado de ExpoCoruña, en la misma ciudad.
+                </p>
+                <p>
+                    En la empresa de trabajo temporal trabajó de administrador de sistemas configurando software en ordenadores y portátiles para su posterior exportación. También clasificó equipos del almacén mediante falta de componentes en cada torreta. Después de 
+                    acabar las prácticas, justo el mismo día terminó el curso. 
+                </p>
+                <p>
+                    Desde junio de 2024 hasta hoy Blasco asiste a eventos y charlas del <a href="https://es.polosemprendemento.gal/polos/costa-da-morte">Polo de Emprendemento de Coristanco</a>, entidad financiada por la Xunta de Galicia que también apoya al empleo tanto juvenil como senior. También cuenta con su <a href="https://www.blascoswebdeveloperstudio.com">página web en Internet</a> 
+                    para publicar todos sus proyectos tanto personales como para empresas y sitios de donde ha estado (tambíen más información en mi línea del tiempo).
+                </p>
+                <p>
+                    Y desde noviembre del mismo año hasta hoy, cuenta con el proyecto de Xuventude Mentoring para sacar partido en mejorar en sus espacios personales y profesionales, como mejoras de su currículum y de su presencia en redes sociales e Internet, realización de cartas de presentación, CANVAS, heramienta G-WAVE para planes de desarrollo, entre otros.
+                </p>
+                <h4>Eche un vistazo a su línea del tiempo y deje su comentario enviandole un mail a <a href="mailto:blascorodriguez@gmail.com">blascorodriguez@gmail.com</a> o mandándole un WhatsApp al teléfono <a href="tel:+34608736780">608 73 67 80</a>.</h4>
+            </div>
+        </section>
+        <script type="text/javascript">
+            let readmore = document.getElementById("readmore");
+            let resume = document.getElementById("resume");
+            let closed1 = document.getElementById("closed1");
+            readmore.addEventListener("click", ()=>{openReadMore(resume)});
+            closed1.addEventListener("click", ()=>{closeReadMore(resume)});
+        </script>
+        <section class="timeline">
+            <div class="schema" id="schema">
+                <script type="text/javascript">
+                    for(let i = 0; i < schema.length; i++) {
+                        document.getElementById("schema").innerHTML += `<div class="podcast${i+1}">
+                            <div class="contentpodcast">
+                                <h1>${schema[i].date}</h1>
+                                <h2>${schema[i].title}</h2>
+                                <button id="button${i}" onclick="showInfoPodcast(${i+1})">+INFO</button>
+                            </div>
+                        </div>
+                        <div class="hrline"></div>
+                        <div class="vline${i+1}">
+                            <div class="vr"></div>
+                        </div>`;
+                    }
+                </script>
+            </div>
+        </section>
+        <section class="infopodcast" id="infopodcast">
+            <span class="closed2" id="closed2"><p>&#128473;</p></span>
+            <div class="readinfo" id="readinfo">
+            </div>
+        </section>
+        <script>
+            document.getElementById("closed2").addEventListener("click", () => {
+                closeInfo(document.getElementById("infopodcast"));
+            });
+        </script>
+        <script>
+            function showInfoPodcast(index) {
+                const panel = document.getElementById("infopodcast");
+                const readinfo = document.getElementById("readinfo");
+                readinfo.innerHTML = "";
+                for(let i = 0; i < schema.length; i++){
+                    if(index == i+1){
+                        readinfo.innerHTML = `
+                            <h1 class='title'>${schema[i].title}</h1>
+                            <h3 class='date'>${schema[i].date}</h3>
+                            <article class='article'>${schema[i].description}</article>
+                        `;
+                    }
+                }
+                openInfo(panel);
+            }
+        </script>
+    </main>
+</body>
+</html>
